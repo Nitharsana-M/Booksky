@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BloomMemories</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Kranky&family=Vend+Sans:ital,wght@0,300..700;1,300..700&display=swap" rel="stylesheet">
+</head>
+<body>
+        <nav  class="navbar">
+            <ul>
+                <li><h1>Booksky</h1></li>
+            </ul>
+        </nav>
+    <div class="container">
+        <div class="book-container">
+            <h2>Hidden World</h2>
+            <h4>A Journey Through the Unknown</h4>
+            <p>In the heart of the city, there exists a hidden world that few have ever seen. It is a place where dreams and reality intertwine, where the ordinary becomes extraordinary. This is the story of a young adventurer named Alex, who stumbled upon this secret realm and embarked on a journey that would change his life forever.</p>
+            <button onclick="deleteBook(event)">Delete</button>
+        </div>
+    </div>
+
+    <div class="popup-overlay">
+        <div class="popup">
+            <h2>Add a New Book</h2>
+            <input type="text" id="book-title" placeholder="Book Title">
+            <input type="text" id="book-author" placeholder="Author">
+            <textarea id="book-description" placeholder="Description"></textarea>
+            <button id="save-book">Save</button>
+            <button id="close-popup">Close</button>
+        </div>
+    </div>
+
+    <button class="add-button" id="add-popup">+</button>
+    
+    <script src="script.js"></script>
+</body>
+</html>

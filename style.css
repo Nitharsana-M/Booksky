@@ -1,0 +1,130 @@
+*{
+    margin:0;
+    padding:0;
+}
+body{
+    font-family: 'Vend Sans', sans-serif;
+    background-color:#1a2021;
+    color: aliceblue;
+    padding-top:70px;
+}
+
+.navbar{
+    height: 70px;
+    width: 100%;
+    top:0;              
+    left:0;            
+    z-index:1000;
+    position: fixed;
+    background-color : rgba(28, 219, 244, 0.954);
+}
+.container{
+    justify-items: center;
+    display:grid;
+    grid-template-columns: repeat(auto-fill,  minmax(250px, 1fr));
+    gap:20px;
+    padding:20px;
+    padding-right: 10px;
+}
+
+.book-container p {
+    overflow-wrap: break-word;
+}
+
+.book-container{
+    background-color: azure;
+    color:black;
+    padding: 20px;
+    width: 250px;
+    overflow-wrap: anywhere;
+}
+
+.book-container button{
+    background-color:rgba(4, 225, 254, 0.954);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border:none;
+    border-radius: 20px;
+    margin-top: 10px;
+    cursor: pointer;
+}
+
+.book-container h2{
+    background-color:#1a2021;
+    padding-left: 20%;
+    border-radius: 20px;
+    color:rgba(4, 225, 254, 0.954);
+}
+
+.add-button{
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: rgba(4, 225, 254, 0.954);
+    color: white;
+    border: none;
+    padding:15px 20px;
+    border-radius: 50%;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+.popup-overlay{
+    background-color: black;
+    opacity: 0.8;
+    position: fixed;
+    width:100%;
+    height:100%;
+    top:0;
+    left:0;
+    z-index: 999;
+    display:none;
+}
+ul{
+    list-style:none;
+    margin:0;
+    padding:0;
+    display:flex;
+}
+
+li{
+    color: black;
+    padding:15px 20px;
+}
+
+.popup{
+    position: fixed;
+    width: 300px;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color:rgba(115, 234, 249, 0.954);
+    padding: 20px;
+    border-radius: 10px;
+    z-index: 1000;
+    display:none;
+}
+
+.popup h2{
+    color:black;
+    margin-bottom: 10px;
+}
+.popup button{
+    background-color:rgba(229, 245, 248, 0.954);
+    color: black;
+    border-color: black;
+    padding: 10px 20px;
+    border:none;
+    border-radius: 20px;
+    margin-top: 10px;
+    cursor: pointer;
+}
+
+.popup input, .popup textarea{
+    width: 100%;
+    padding: 10px 0px;
+    margin-bottom: 10px;
+    border: none;
+    border-radius: 5px;
+}
